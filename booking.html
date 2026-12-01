@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>Booking</title>
+    <meta charset='utf-8'>
+    <link rel="stylesheet" href="CAstyle.css">
+  </head>
+  <body>
+    <header id="header">
+        <h1>Seaside House</h1>
+    <nav id="nav">
+        <p class="navbar">
+            <a href="index.html" class="navbar">Home</a>
+            <a href="house.html" class="navbar">Property</a>
+            <a href="location.html" class="navbar">Location</a>
+            <a href="booking.html" class="navbar">Book</a>
+        </p>
+    </nav>
+    </header>
+        <main>
+        <h1 style="text-align: center;">Booking Enquiry</h1>
+
+<div id="form">
+<!--https://www.w3schools.com/html/html_forms.asp
+https://www.w3schools.com/html/html_form_elements.asp
+https://www.w3schools.com/html/html_form_input_types.asp-->
+
+<form action="mailto:T00297007@mymtu.ie" method="post" enctype="text/plain">
+    <h2>Your Details</h2>
+
+    <label>Email Address:</label>
+    <input type="email" name="email" required>
+    <br><br>
+
+    <label>Phone Number:</label>
+    <input type="tel" name="phone" required>
+    <br><br>
+
+    <h2>Tell us about your stay</h2>
+
+    <label>Why would you like to stay at Seaside House?</label>
+    <br>
+    <textarea name="reason" rows="5" cols="40"></textarea>
+
+    <h2>Questions</h2>
+
+    <p>1. How many people will be staying?</p>
+
+    <input type="radio" name="people" value="1-2">
+    1-2 people
+    <br>
+
+    <input type="radio" name="people" value="3-4">
+    3-4 people
+    <br>
+
+    <input type="radio" name="people" value="5-6">
+    5-6 people
+    <br>
+
+    <input type="radio" name="people" value="7+">
+    7 or more people
+
+    <br><br>
+
+    <p>2. How long are you planning to stay?</p>
+
+    <select name="duration">
+        <option value="weekend">Weekend</option>
+        <option value="1 week">One week</option>
+        <option value="2 weeks">Two weeks</option>
+        <option value="longer">More than two weeks</option>
+    </select>
+
+    <br><br>
+
+    <p>3. What about the property interests you most?</p>
+
+    <input type="checkbox" name="facilities" value="location">
+    Location of the house
+    <br>
+
+    <input type="checkbox" name="facilities" value="garden">
+    Large garden
+    <br>
+
+    <input type="checkbox" name="facilities" value="office">
+    Home office
+    <br>
+
+    <input type="checkbox" name="facilities" value="house size">
+    Large house size
+
+    <br><br>
+
+    <input type="submit" value="Submit">
+
+</form>
+</div>
+        </main>
+        
+    <footer id="footer">
+        <p id="email"><a href="mailto:t00297007@mymtu.ie">Email</a></p>
+        <p id="airbnb"><a href="https://www.airbnb.ie/rooms/51593112?locale=en&_set_bev_on_new_domain=1739884562_EAMzNiZmY1YTVmZW&source_impression_id=p3_1739884564_P3Md_Wanx5MMAXbb">Airbnb</a></p>
+    </footer>
+  </body>
+</html>
+
